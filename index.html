@@ -10,13 +10,7 @@
             background-color: #2196f3
         }
 
-        #allbuttons {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        h1 {
+        #lol {
             text-align: center;
             color: white;
             font-family: "Russo One", sans-serif;
@@ -24,35 +18,26 @@
             font-style: normal;
             -webkit-text-stroke: 1px #000;
             position: relative;
-
+            padding-bottom: 10px;
         }
 
         #onebutton {
-            height: 80px;
-            width: 120px;
-            position: relative;
-            left: 42%;
-            background: red;
+            background: darkred;
             border-radius: 8px;
             font-family: "Russo One", sans-serif;
             font-weight: 400;
             font-style: normal;
             border: 2px solid #000;
             color: white;
-            -webkit-text-stroke: 1px #000;
             text-align: center;
-
         }
 
         #onebutton:active {
-            background: palevioletred
+            color: #fcfdfd;
+            text-shadow: 0 0 10px pink, 0 0 20px pink;
         }
 
         #twobutton {
-            height: 80px;
-            width: 120px;
-            position: relative;
-            left: 42%;
             background: darkblue;
             border-radius: 8px;
             font-family: "Russo One", sans-serif;
@@ -63,18 +48,16 @@
             -webkit-text-stroke: 1px #000;
             text-align: center;
 
+
         }
 
         #twobutton:active {
-            background: turquoise
+            color: #fcfdfd;
+            text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
         }
 
         #threebutton {
-            height: 80px;
-            width: 120px;
-            position: relative;
-            left: 42%;
-            background: goldenrod;
+            background: orange;
             border-radius: 8px;
             font-family: "Russo One", sans-serif;
             font-weight: 400;
@@ -87,41 +70,70 @@
         }
 
         #threebutton:active {
-            background: khaki
+            color: #fcfdfd;
+            text-shadow: 0 0 10px yellow, 0 0 20px yellow;
         }
 
-        #image1 {
-            left: 175px;
+        .common {
             display: flex;
-            position: relative;
+            flex-direction: column;
+            text-align: center;
+
         }
 
-        #image2 {
+        #allbuttons {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
             position: relative;
-            top: 330px;
-            width: 10%;
-            height: 10%;
+            align-items: center;
+            gap: 0px;
         }
 
-        #image3 {
-            position: relative;
-            top: 330px;
-            width: 10%;
-            height: 10%;
+        #fourbutton {
+            background: darkgreen;
+            border-radius: 8px;
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            border: 2px solid #000;
+            color: white;
+            -webkit-text-stroke: 1px #000;
+            text-align: center;
+        }
+
+        #fivebutton {
+            background: purple;
+            border-radius: 8px;
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            border: 2px solid #000;
+            color: white;
+            -webkit-text-stroke: 1px #000;
+            text-align: center;
+        }
+
+        #fourbutton:active {
+            color: white;
+            text-shadow: 0 0 10px lawngreen, 0 0 20px lawngreen;
+        }
+
+        #fivebutton:active {
+            color: white;
+            text-shadow: 0 0 10px plum, 0 0 20px plum;
         }
     </style>
-    <img src="https://ssau.ru/i/logo/ssau_preview.jpg" id="image1">
-    <img src="https://cdn-icons-png.flaticon.com/512/88/88271.png" id="image2">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Windows_Settings_app_icon.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original"
-        id="image3">
 </head>
 
 <body>
-    <h1 id="lol">Сайт для иностранных студентов</h1>
+    <h1 id="lol" class="common">Сайт для иностранных студентов</h1>
     <div id="allbuttons">
-        <button id="onebutton">Для китайских студентов</button>
-        <button id="twobutton">Для французских студентов</button>
-        <button id="threebutton">Для испанских студентов</button>
+        <button id="onebutton" class="common">面向中国学生</button>
+        <button id="twobutton" class="common">Para estudiantes de francés</button>
+        <button id="threebutton" class="common">Para estudiantes de español</button>
+        <button id="fourbutton" class="common">Türkmen talyplary üçin</button>
+        <button id="fivebutton" class="common">for English students</button>
     </div>
     <script>
         const onebutton = document.getElementById('onebutton');
@@ -133,12 +145,11 @@
             const threebutton = document.getElementById('threebutton');
             threebutton.style.display = 'none';
             this.style.display = 'none';
-            const image1 = document.getElementById('image1');
-            image1.style.display = 'none'
-            const image3 = document.getElementById('image3');
-            image3.style.display = 'none'
-            const image2 = document.getElementById('image2');
-            image2.style.display = 'none'
+            const fourbutton = document.getElementById('fourbutton');
+            fourbutton.style.display = 'none';
+            const fivebutton = document.getElementById('fivebutton');
+            fivebutton.style.display = 'none';
+
         })
         const twobutton = document.getElementById('twobutton');
         twobutton.addEventListener('click', function () {
@@ -149,12 +160,10 @@
             const threebutton = document.getElementById('threebutton');
             threebutton.style.display = 'none';
             this.style.display = 'none';
-            const image1 = document.getElementById('image1');
-            image1.style.display = 'none'
-            const image3 = document.getElementById('image3');
-            image3.style.display = 'none'
-            const image2 = document.getElementById('image2');
-            image2.style.display = 'none'
+            const fourbutton = document.getElementById('fourbutton');
+            fourbutton.style.display = 'none';
+            const fivebutton = document.getElementById('fivebutton');
+            fivebutton.style.display = 'none';
         })
         const threebutton = document.getElementById('threebutton');
         threebutton.addEventListener('click', function () {
@@ -165,15 +174,13 @@
             const onebutton = document.getElementById('onebutton');
             onebutton.style.display = 'none';
             this.style.display = 'none';
-            const image1 = document.getElementById('image1');
-            image1.style.display = 'none'
-            const image3 = document.getElementById('image3');
-            image3.style.display = 'none'
-            const image2 = document.getElementById('image2');
-            image2.style.display = 'none'
+            const fourbutton = document.getElementById('fourbutton');
+            fourbutton.style.display = 'none';
+            const fivebutton = document.getElementById('fivebutton');
+            fivebutton.style.display = 'none';
         })
-        const image2 = document.getElementById('image2');
-        image2.addEventListener('click', function () {
+        const fourbutton = document.getElementById('fourbutton');
+        fourbutton.addEventListener('click', function () {
             const lol = document.getElementById('lol');
             lol.style.display = 'none';
             const twobutton = document.getElementById('twobutton');
@@ -181,16 +188,13 @@
             const onebutton = document.getElementById('onebutton');
             onebutton.style.display = 'none';
             this.style.display = 'none';
-            const image1 = document.getElementById('image1');
-            image1.style.display = 'none'
-            this.style.display = 'none';
-            const image3 = document.getElementById('image3');
-            image3.style.display = 'none'
             const threebutton = document.getElementById('threebutton');
             threebutton.style.display = 'none';
+            const fivebutton = document.getElementById('fivebutton');
+            fivebutton.style.display = 'none';
         })
-        const image3 = document.getElementById('image3');
-        image3.addEventListener('click', function () {
+        const fivebutton = document.getElementById('fivebutton');
+        fivebutton.addEventListener('click', function () {
             const lol = document.getElementById('lol');
             lol.style.display = 'none';
             const twobutton = document.getElementById('twobutton');
@@ -198,13 +202,10 @@
             const onebutton = document.getElementById('onebutton');
             onebutton.style.display = 'none';
             this.style.display = 'none';
-            const image1 = document.getElementById('image1');
-            image1.style.display = 'none'
-            this.style.display = 'none';
-            const image2 = document.getElementById('image2');
-            image2.style.display = 'none'
             const threebutton = document.getElementById('threebutton');
             threebutton.style.display = 'none';
+            const fourbutton = document.getElementById('fourbutton');
+            fourbutton.style.display = 'none';
         })
     </script>
 </body>
